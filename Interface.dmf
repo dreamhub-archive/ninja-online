@@ -1,0 +1,148 @@
+macro "macro"
+	elem 
+		name = "Space"
+		command = "Dash 1"
+	elem 
+		name = "Space+UP"
+		command = "Dash 0"
+	elem 
+		name = "0"
+		command = "Hotslot 10"
+	elem 
+		name = "1"
+		command = "Hotslot 1"
+	elem 
+		name = "2"
+		command = "Hotslot 2"
+	elem 
+		name = "3"
+		command = "Hotslot 3"
+	elem 
+		name = "4"
+		command = "Hotslot 4"
+	elem 
+		name = "5"
+		command = "Hotslot 5"
+	elem 
+		name = "6"
+		command = "Hotslot 6"
+	elem 
+		name = "7"
+		command = "Hotslot 7"
+	elem 
+		name = "8"
+		command = "Hotslot 8"
+	elem 
+		name = "9"
+		command = "Hotslot 9"
+	elem 
+		name = "A"
+		command = "KeyDir 8 1"
+	elem 
+		name = "A+UP"
+		command = "KeyDir 8 0"
+	elem 
+		name = "D"
+		command = "KeyDir 4 1"
+	elem 
+		name = "D+UP"
+		command = "KeyDir 4 0"
+	elem 
+		name = "E"
+		command = "UpRunSpeed"
+	elem 
+		name = "I"
+		command = "OpenInventory"
+	elem 
+		name = "J"
+		command = "MakeScroll"
+	elem 
+		name = "K"
+		command = "IncreaseLevel"
+	elem 
+		name = "L"
+	elem 
+		name = "N"
+		command = "OpenCharacterInfo"
+	elem 
+		name = "O"
+		command = "OpenJutsu"
+	elem 
+		name = "Q"
+		command = "Self-Level-Up"
+	elem 
+		name = "S"
+		command = "KeyDir 2 1"
+	elem 
+		name = "S+UP"
+		command = "KeyDir 2 0"
+	elem 
+		name = "W"
+		command = "KeyDir 1 1"
+	elem 
+		name = "W+UP"
+		command = "KeyDir 1 0"
+	elem 
+		name = "SHIFT"
+		command = "RunToggle 1"
+	elem 
+		name = "SHIFT+UP"
+		command = "RunToggle 0"
+
+
+window "mainwindow"
+	elem "mainwindow"
+		type = MAIN
+		pos = 281,0
+		size = 928x640
+		anchor1 = none
+		anchor2 = none
+		background-color = #8d9aa0
+		is-default = true
+		border = line
+		saved-params = "pos;size;is-minimized;is-maximized"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+		icon = 'Pixel Art\\PNGs\\Logo.png'
+		macro = "macro"
+		menu = "menu"
+	elem "map1"
+		type = MAP
+		pos = 0,0
+		size = 928x640
+		anchor1 = 0,0
+		anchor2 = 100,100
+		border = line
+		right-click = true
+		saved-params = "icon-size"
+		icon-size = 32
+		zoom = 1
+	elem "input1"
+		type = INPUT
+		pos = 674,611
+		size = 250x21
+		anchor1 = 73,95
+		anchor2 = 100,99
+		font-family = "Arial"
+		font-size = 8
+		text-color = #c1c7dd
+		background-color = #895316
+		border = line
+		saved-params = ""
+		command = "Say"
+	elem "output1"
+		type = OUTPUT
+		pos = 674,479
+		size = 250x134
+		anchor1 = 73,75
+		anchor2 = 100,96
+		font-family = "Arial"
+		font-size = 8
+		text-color = #ced9df
+		background-color = #6f4309
+		is-default = true
+		border = line
+		drop-zone = true
+		saved-params = "max-lines"
+

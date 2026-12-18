@@ -1,0 +1,76 @@
+// DM Environment file for Magic MMO.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "Pixel Art"
+#define FILE_DIR "Pixel Art/Base Work"
+#define FILE_DIR "Pixel Art/Base Work/Hairs"
+#define FILE_DIR "Pixel Art/Base Work/Hairs/Hair_1"
+#define FILE_DIR "Pixel Art/Base Work/NPCs"
+#define FILE_DIR "Pixel Art/Buildings"
+#define FILE_DIR "Pixel Art/Buildings/Land of Fire"
+#define FILE_DIR "Pixel Art/Buildings/Land of Fire/Academy"
+#define FILE_DIR "Pixel Art/Buildings/Land of Fire/Academy/Interior"
+#define FILE_DIR "Pixel Art/Effects"
+#define FILE_DIR "Pixel Art/Interface"
+#define FILE_DIR "Pixel Art/Interface/Healthbars"
+#define FILE_DIR "Pixel Art/Interface/Healthbars/Party"
+#define FILE_DIR "Pixel Art/Interface/Menus"
+#define FILE_DIR "Pixel Art/Interface/Menus/Character_Info"
+#define FILE_DIR "Pixel Art/Interface/Menus/Inventory"
+#define FILE_DIR "Pixel Art/Interface/Menus/Jutsus"
+#define FILE_DIR "Pixel Art/Interface/Minimap"
+#define FILE_DIR "Pixel Art/Items"
+#define FILE_DIR "Pixel Art/Overlays"
+#define FILE_DIR "Pixel Art/Overlays/Clothing"
+#define FILE_DIR "Pixel Art/Overlays/Clothing/Shorts"
+#define FILE_DIR "Pixel Art/Passive Tree"
+#define FILE_DIR "Pixel Art/PNGs"
+#define FILE_DIR "Pixel Art/Skills"
+#define FILE_DIR "Pixel Art/Skills/General Skills"
+#define FILE_DIR "Pixel Art/Skills/Genjutsu Skills"
+#define FILE_DIR "Pixel Art/Skills/Ninjutsu Skills"
+#define FILE_DIR "Pixel Art/Skills/Ninjutsu Skills/Body Replacement"
+#define FILE_DIR "Pixel Art/Skills/Taijutsu Skills"
+#define FILE_DIR "Pixel Art/Skills/Taijutsu Skills/Daze Punch"
+#define FILE_DIR "Pixel Art/Tilesets"
+#define FILE_DIR "Pixel Art/Tilesets/CliffTiles"
+#define FILE_DIR "Pixel Art/Tilesets/DirtTiles"
+#define FILE_DIR "Pixel Art/Tilesets/Fences"
+#define FILE_DIR "Pixel Art/Tilesets/GrassTiles"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "____Patch Notes.dm"
+#include "___Global Preprocessors.dm"
+#include "__Standing Layer Snippet.dm"
+#include "_Core.dm"
+#include "bags.dm"
+#include "Chat.dm"
+#include "Combat Handlers.dm"
+#include "FX.dm"
+#include "Interface Handling.dm"
+#include "Items.dm"
+#include "Jutsu Handling.dm"
+#include "Jutsus.dm"
+#include "Mobs.dm"
+#include "New Movement.dm"
+#include "Passive Handling.dm"
+#include "Player Variables.dm"
+#include "Popup Menus.dm"
+#include "Quests.dm"
+#include "Stats.dm"
+#include "Interface.dmf"
+#include "Map.dmm"
+#include "Pixel Art\Buildings\Land of Fire\Academy\Interior\Interior.dm"
+#include "Pixel Art\Tilesets\Tilesets.dm"
+// END_INCLUDE
+

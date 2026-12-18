@@ -1,0 +1,661 @@
+TILE ADJACENCY, LEARNED
+=======================
+
+2500 distinct (sheet, a, dir, b) keys.
+Per-sheet pairs are same-sheet only; the cross-sheet links
+below them are the separate graph. Every adjacency is counted twice,
+once from each end, so freq[A][E][B] == freq[B][W][A].
+A direction's percentages are of THAT direction's total.
+
+
+=== CROSS-SHEET LINKS ===
+53 tiles over all sheets, 1354 pairs in sheet-blind space.
+190 mutual relations survive both gates, 38 of them cross a .dmi boundary.
+Used ONLY to fill the middle of a frame set; see the (adopted: ...) lines per sheet below.
+
+
+--- sheet 0: darkness.dmi --- 1888420 observations, 16 pairs
+    ids: 0=""  
+
+  tile 0    ""   1888420 obs   self 99.6%
+      N   235725 :  0=235725(100%)
+      NE  234515 :  0=234515(100%)
+      E   235818 :  0=235818(100%)
+      SE  234507 :  0=234507(100%)
+      S   235725 :  0=235725(100%)
+      SW  234515 :  0=234515(100%)
+      W   235818 :  0=235818(100%)
+      NW  234507 :  0=234507(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                   
+
+
+--- sheet 7: Log.dmi --- 128 observations, 8 pairs
+    ids: 1="shadow"  
+
+  tile 1    "shadow"   128 obs   self 0.0%
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 1    shadow         
+
+
+--- sheet 31: Normal_Dirt.dmi --- 6144 observations, 16 pairs
+    ids: 0=""  
+
+  tile 0    ""   6144 obs   self 87.2%
+      N      681 :  0=681(100%)
+      NE     649 :  0=649(100%)
+      E      703 :  0=703(100%)
+      SE     646 :  0=646(100%)
+      S      681 :  0=681(100%)
+      SW     649 :  0=649(100%)
+      W      703 :  0=703(100%)
+      NW     646 :  0=646(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                   
+
+
+--- sheet 32: Normal_Grass.dmi --- 2020482 observations, 496 pairs
+    ids: 0=""  1="1"  2="2"  3="3"  4="4"  5="5"  6="6"  7="7"  8="8"  9="9"  10="10"  11="11"  12="12"  
+
+  tile 0    ""   2015329 obs   self 99.8%
+      N   251873 :  0=251783(100%)  1=30(0%)  3=29(0%)  7=31(0%)
+      NE  251248 :  0=251094(100%)  1=31(0%)  2=1(0%)  3=16(0%)  5=46(0%)  6=17(0%)  7=21(0%)  9=3(0%)  12=19(0%)
+      E   251879 :  0=251760(100%)  1=32(0%)  5=55(0%)  6=31(0%)  11=1(0%)
+      SE  251250 :  0=251087(100%)  1=16(0%)  2=30(0%)  4=1(0%)  5=48(0%)  6=31(0%)  8=14(0%)  10=21(0%)  11=2(0%)
+      S   251877 :  0=251783(100%)  2=38(0%)  6=31(0%)  8=24(0%)  12=1(0%)
+      SW  251245 :  0=251094(100%)  2=27(0%)  3=15(0%)  4=50(0%)  6=16(0%)  7=2(0%)  8=24(0%)  9=11(0%)  12=6(0%)
+      W   251872 :  0=251760(100%)  3=29(0%)  4=57(0%)  5=1(0%)  8=24(0%)  10=1(0%)
+      NW  251241 :  0=251087(100%)  1=15(0%)  3=29(0%)  4=49(0%)  5=2(0%)  7=22(0%)  8=14(0%)  10=9(0%)  11=14(0%)
+
+  tile 1    "1"   479 obs   self 4.6%
+      N       31 :  1=1(3%)  5=7(23%)  6=7(23%)  9=3(10%)  12=13(42%)
+      NE      23 :  2=4(17%)  4=7(30%)  8=5(22%)  10=4(17%)  11=3(13%)
+      E       28 :  3=8(29%)  7=6(21%)  9=3(11%)  12=11(39%)
+      SE      29 :  0=15(52%)  1=10(34%)  5=4(14%)
+      S       31 :  0=30(97%)  1=1(3%)
+      SW      31 :  0=31(100%)
+      W       32 :  0=32(100%)
+      NW      32 :  0=16(50%)  1=10(31%)  7=6(19%)
+
+  tile 2    "2"   515 obs   self 7.8%
+      N       38 :  0=38(100%)
+      NE      37 :  0=27(73%)  5=5(14%)  6=5(14%)
+      E       37 :  2=20(54%)  4=1(3%)  8=7(19%)  10=9(24%)
+      SE      21 :  3=7(33%)  4=2(10%)  7=8(38%)  9=1(5%)  12=3(14%)
+      S       21 :  5=1(5%)  7=14(67%)  11=3(14%)  12=3(14%)
+      SW      23 :  0=1(4%)  1=4(17%)  5=2(9%)  7=8(35%)  10=5(22%)  11=2(9%)  12=1(4%)
+      W       37 :  2=20(54%)  6=9(24%)  7=1(3%)  9=5(14%)  12=2(5%)
+      NW      37 :  0=30(81%)  4=4(11%)  8=3(8%)
+
+  tile 3    "3"   438 obs   self 3.2%
+      N       29 :  4=7(24%)  8=8(28%)  10=5(17%)  11=9(31%)
+      NE      29 :  0=15(52%)  3=7(24%)  7=7(24%)
+      E       29 :  0=29(100%)
+      SE      29 :  0=29(100%)
+      S       29 :  0=29(100%)
+      SW      28 :  0=16(57%)  3=7(25%)  4=3(11%)  5=1(4%)  10=1(4%)
+      W       27 :  1=8(30%)  5=1(4%)  7=7(26%)  10=4(15%)  11=7(26%)
+      NW      20 :  2=7(35%)  5=5(25%)  6=6(30%)  9=1(5%)  12=1(5%)
+
+  tile 4    "4"   786 obs   self 10.7%
+      N       57 :  4=42(74%)  5=1(2%)  8=6(11%)  10=4(7%)  11=4(7%)
+      NE      56 :  0=50(89%)  3=3(5%)  7=3(5%)
+      E       57 :  0=57(100%)
+      SE      57 :  0=49(86%)  2=4(7%)  8=4(7%)
+      S       57 :  3=7(12%)  4=42(74%)  9=5(9%)  12=3(5%)
+      SW      44 :  1=7(16%)  5=26(59%)  7=1(2%)  10=4(9%)  11=2(5%)  12=4(9%)
+      W       41 :  2=1(2%)  5=33(80%)  10=3(7%)  12=4(10%)
+      NW      45 :  0=1(2%)  2=2(4%)  5=26(58%)  6=5(11%)  9=2(4%)  10=4(9%)  12=5(11%)
+
+  tile 5    "5"   758 obs   self 10.0%
+      N       55 :  2=1(2%)  5=38(69%)  6=10(18%)  12=6(11%)
+      NE      41 :  2=2(5%)  3=1(2%)  4=26(63%)  8=5(12%)  10=5(12%)  11=2(5%)
+      E       39 :  0=1(3%)  3=1(3%)  4=33(85%)  9=2(5%)  11=2(5%)
+      SE      40 :  0=2(5%)  3=5(12%)  4=26(65%)  7=2(5%)  9=1(2%)  11=1(2%)  12=3(8%)
+      S       55 :  1=7(13%)  4=1(2%)  5=38(69%)  10=8(15%)  11=1(2%)
+      SW      55 :  0=46(84%)  2=5(9%)  6=4(7%)
+      W       55 :  0=55(100%)
+      NW      54 :  0=48(89%)  1=4(7%)  7=2(4%)
+
+  tile 6    "6"   466 obs   self 3.9%
+      N       31 :  0=31(100%)
+      NE      30 :  0=16(53%)  5=4(13%)  6=9(30%)  11=1(3%)
+      E       29 :  2=9(31%)  8=7(24%)  10=12(41%)  11=1(3%)
+      SE      23 :  3=6(26%)  4=5(22%)  7=4(17%)  9=3(13%)  11=2(9%)  12=3(13%)
+      S       30 :  1=7(23%)  5=10(33%)  10=12(40%)  11=1(3%)
+      SW      31 :  0=17(55%)  2=5(16%)  6=9(29%)
+      W       31 :  0=31(100%)
+      NW      31 :  0=31(100%)
+
+  tile 7    "7"   432 obs   self 6.0%
+      N       19 :  2=14(74%)  8=2(11%)  9=2(11%)  10=1(5%)
+      NE      22 :  0=2(9%)  2=8(36%)  4=1(5%)  8=3(14%)  9=1(5%)  10=5(23%)  11=2(9%)
+      E       28 :  2=1(4%)  3=7(25%)  7=13(46%)  12=7(25%)
+      SE      30 :  0=22(73%)  1=6(20%)  5=2(7%)
+      S       31 :  0=31(100%)
+      SW      31 :  0=21(68%)  3=7(23%)  4=3(10%)
+      W       29 :  1=6(21%)  7=13(45%)  10=4(14%)  11=6(21%)
+      NW      20 :  2=8(40%)  5=2(10%)  6=4(20%)  9=3(15%)  12=3(15%)
+
+  tile 8    "8"   366 obs   self 3.3%
+      N       24 :  0=24(100%)
+      NE      24 :  0=24(100%)
+      E       24 :  0=24(100%)
+      SE      24 :  0=14(58%)  2=3(12%)  8=6(25%)  12=1(4%)
+      S       24 :  3=8(33%)  4=6(25%)  7=2(8%)  9=6(25%)  12=2(8%)
+      SW      18 :  1=5(28%)  5=5(28%)  7=3(17%)  10=3(17%)  11=2(11%)
+      W       24 :  2=7(29%)  6=7(29%)  9=6(25%)  12=4(17%)
+      NW      24 :  0=14(58%)  4=4(17%)  8=6(25%)
+
+  tile 9    "9"   155 obs   self 2.6%
+      N       11 :  4=5(45%)  8=6(55%)
+      NE      11 :  0=11(100%)
+      E       11 :  2=5(45%)  8=6(55%)
+      SE      10 :  3=1(10%)  4=2(20%)  7=3(30%)  9=2(20%)  11=1(10%)  12=1(10%)
+      S        5 :  1=3(60%)  7=2(40%)
+      SW       6 :  0=3(50%)  7=1(17%)  10=2(33%)
+      W        7 :  1=3(43%)  5=2(29%)  10=2(29%)
+      NW      10 :  2=1(10%)  5=1(10%)  6=3(30%)  9=2(20%)  12=3(30%)
+
+  tile 10   "10"   303 obs   self 2.0%
+      N       21 :  5=8(38%)  6=12(57%)  11=1(5%)
+      NE      18 :  2=5(28%)  3=1(6%)  4=4(22%)  8=3(17%)  9=2(11%)  10=3(17%)
+      E       15 :  0=1(7%)  3=4(27%)  4=3(20%)  7=4(27%)  9=2(13%)  11=1(7%)
+      SE      14 :  0=9(64%)  4=4(29%)  12=1(7%)
+      S       14 :  3=5(36%)  4=4(29%)  7=1(7%)  12=4(29%)
+      SW      17 :  1=4(24%)  5=5(29%)  7=5(29%)  10=3(18%)
+      W       21 :  2=9(43%)  6=12(57%)
+      NW      21 :  0=21(100%)
+
+  tile 11   "11"   186 obs   self 3.2%
+      N        5 :  2=3(60%)  5=1(20%)  6=1(20%)
+      NE       9 :  2=2(22%)  4=2(22%)  8=2(22%)  11=3(33%)
+      E       13 :  3=7(54%)  7=6(46%)
+      SE      14 :  0=14(100%)
+      S       14 :  3=9(64%)  4=4(29%)  10=1(7%)
+      SW      11 :  1=3(27%)  5=2(18%)  6=1(9%)  7=2(18%)  11=3(27%)
+      W        8 :  0=1(12%)  5=2(25%)  6=1(12%)  10=1(12%)  12=3(38%)
+      NW       6 :  0=2(33%)  5=1(17%)  6=2(33%)  9=1(17%)
+
+  tile 12   "12"   269 obs   self 3.7%
+      N       13 :  0=1(8%)  2=3(23%)  4=3(23%)  8=2(15%)  10=4(31%)
+      NE      11 :  0=6(55%)  2=1(9%)  4=4(36%)
+      E       13 :  2=2(15%)  4=4(31%)  8=4(31%)  11=3(23%)
+      SE      17 :  3=1(6%)  4=5(29%)  7=3(18%)  9=3(18%)  12=5(29%)
+      S       19 :  1=13(68%)  5=6(32%)
+      SW      19 :  0=19(100%)
+      W       18 :  1=11(61%)  7=7(39%)
+      NW      17 :  2=3(18%)  5=3(18%)  6=3(18%)  8=1(6%)  9=1(6%)  10=1(6%)  12=5(29%)
+
+    neighbours (mutual: both tiles name each other)   63 one-sided claims dropped
+      tile 0                     N=7(n=31, accepts 1)  NE=1(n=31, accepts 1)  E=5(n=55, accepts 1)  S=2(n=38, accepts 1)  W=4(n=57, accepts 1)
+      tile 1    1                SE=5(n=4, accepts 1)  SW=0(n=31, accepts 6)
+      tile 2    2                N=0(n=38, accepts 3)
+      tile 3    3                SW=4(n=3, accepts 1)
+      tile 4    4                NE=3(n=3, accepts 2)  E=0(n=57, accepts 3)  SE=8(n=4, accepts 2)  S=9(n=5, accepts 2)  W=5(n=33, accepts 1)  NW=5(n=26, accepts 3)
+      tile 5    5                N=12(n=6, accepts 2)  E=4(n=33, accepts 2)  SE=4(n=26, accepts 4)  SW=6(n=4, accepts 2)  W=0(n=55, accepts 3)  NW=1(n=4, accepts 2)
+      tile 6    6                NE=5(n=4, accepts 2)  E=10(n=12, accepts 2)  S=10(n=12, accepts 2)
+      tile 7    7                N=9(n=2, accepts 2)  E=12(n=7, accepts 2)  S=0(n=31, accepts 3)  W=11(n=6, accepts 2)
+      tile 8    8                W=9(n=6, accepts 2)  NW=4(n=4, accepts 1)
+      tile 9    9                N=4(n=5, accepts 3)  E=8(n=6, accepts 4)  S=7(n=2, accepts 3)
+      tile 10   10               N=6(n=12, accepts 3)  W=6(n=12, accepts 3)
+      tile 11   11               E=7(n=6, accepts 3)
+      tile 12   12               S=5(n=6, accepts 3)  W=7(n=7, accepts 3)
+
+    layout from the walk
+
+    sheet layout  4 x 6, 13 of 13 tiles placed
+      1              .              .              3              
+      .              5              4              .              
+      6              10             9              8              
+      .              11             7              12             
+      .              .              ?              .              
+      .              .              2              .              
+    13 placed of 13, 8 conflicts   (partial)
+
+    3 sets after cutting where the art does not meet:  2x2/3 tiles  2x2/3 tiles  3x3/5 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 4 cols, 5 of 13 frames read, 13 placed by the walk, decoded here]
+      tile 0     1 1 1 1   0x0100010001000100
+      tile 1     0 0 0 1   0x0000000001000000
+      tile 2     1 1 0 0   0x0100000000000100
+      tile 3     0 0 1 0   0x0000010000000000
+      tile 4     1 1 1 1   0x0100010001000100
+      tile 5     1 1 1 1   0x0100010001000100
+      tile 6     0 1 0 1   0x0000000001000100
+      tile 7     1 1 1 1   0x0100010001000100
+      tile 8     1 0 1 0   0x0100010000000000
+      tile 9     1 1 1 1   0x0100010001000100
+      tile 10    1 1 1 1   0x0100010001000100
+      tile 11    1 1 1 1   0x0100010001000100
+      tile 12    1 0 1 0   0x0100010000000000
+
+
+--- sheet 36: Mud.dmi --- 772 observations, 220 pairs
+    ids: 0=""  1="1"  2="2"  3="3"  4="4"  5="5"  6="6"  7="7"  9="9"  10="10"  11="11"  12="12"  
+
+  tile 0    ""   198 obs   self 21.2%
+      N       15 :  0=4(27%)  2=4(27%)  3=7(47%)
+      NE      15 :  0=9(60%)  1=1(7%)  3=4(27%)  6=1(7%)
+      E       15 :  0=8(53%)  4=1(7%)  6=6(40%)
+      SE      15 :  4=1(7%)  6=3(20%)  7=5(33%)  10=6(40%)
+      S       15 :  0=4(27%)  6=5(33%)  7=6(40%)
+      SW      15 :  0=9(60%)  6=4(27%)  7=1(7%)  9=1(7%)
+      W       15 :  0=8(53%)  3=6(40%)  5=1(7%)
+      NW      15 :  2=4(27%)  3=4(27%)  11=7(47%)
+
+  tile 1    "1"   15 obs   self 0.0%
+      N        1 :  12=1(100%)
+      E        1 :  12=1(100%)
+      SE       1 :  10=1(100%)
+      S        1 :  6=1(100%)
+      SW       1 :  0=1(100%)
+      W        1 :  3=1(100%)
+      NW       1 :  11=1(100%)
+
+  tile 2    "2"   56 obs   self 0.0%
+      NE       4 :  11=4(100%)
+      E        4 :  3=4(100%)
+      SE       4 :  0=4(100%)
+      S        4 :  0=4(100%)
+      SW       4 :  3=4(100%)
+      W        4 :  11=4(100%)
+
+  tile 3    "3"   101 obs   self 4.0%
+      N        7 :  11=7(100%)
+      NE       7 :  2=4(57%)  3=2(29%)  12=1(14%)
+      E        7 :  0=6(86%)  1=1(14%)
+      SE       7 :  0=4(57%)  6=3(43%)
+      S        7 :  0=7(100%)
+      SW       7 :  0=4(57%)  3=2(29%)  5=1(14%)
+      W        7 :  2=4(57%)  11=3(43%)
+
+  tile 4    "4"   14 obs   self 0.0%
+      N        1 :  6=1(100%)
+      NE       1 :  10=1(100%)
+      S        1 :  10=1(100%)
+      SW       1 :  7=1(100%)
+      W        1 :  0=1(100%)
+      NW       1 :  0=1(100%)
+
+  tile 5    "5"   13 obs   self 0.0%
+      N        1 :  11=1(100%)
+      NE       1 :  3=1(100%)
+      E        1 :  0=1(100%)
+      SE       1 :  7=1(100%)
+      S        1 :  9=1(100%)
+
+  tile 6    "6"   88 obs   self 2.3%
+      N        6 :  0=5(83%)  1=1(17%)
+      NE       6 :  0=4(67%)  6=1(17%)  12=1(17%)
+      E        6 :  7=4(67%)  10=2(33%)
+      S        6 :  4=1(17%)  10=5(83%)
+      SW       6 :  0=1(17%)  6=1(17%)  7=4(67%)
+      W        6 :  0=6(100%)
+      NW       6 :  0=3(50%)  3=3(50%)
+
+  tile 7    "7"   80 obs   self 2.5%
+      N        6 :  0=6(100%)
+      NE       6 :  0=1(17%)  4=1(17%)  6=4(67%)
+      E        6 :  7=1(17%)  10=5(83%)
+      SW       4 :  10=4(100%)
+      W        6 :  6=4(67%)  7=1(17%)  9=1(17%)
+      NW       6 :  0=5(83%)  5=1(17%)
+
+  tile 9    "9"   11 obs   self 0.0%
+      N        1 :  5=1(100%)
+      NE       1 :  0=1(100%)
+      E        1 :  7=1(100%)
+
+  tile 10   "10"   82 obs   self 2.4%
+      N        7 :  4=1(14%)  6=5(71%)  12=1(14%)
+      NE       5 :  7=4(80%)  10=1(20%)
+      SW       2 :  4=1(50%)  10=1(50%)
+      W        7 :  6=2(29%)  7=5(71%)
+      NW       7 :  0=6(86%)  1=1(14%)
+
+  tile 11   "11"   92 obs   self 6.5%
+      NE       3 :  11=3(100%)
+      E        8 :  2=4(50%)  3=3(38%)  12=1(12%)
+      SE       8 :  0=7(88%)  1=1(12%)
+      S        8 :  3=7(88%)  5=1(12%)
+      SW       7 :  2=4(57%)  11=3(43%)
+
+  tile 12   "12"   22 obs   self 9.1%
+      SE       1 :  12=1(100%)
+      S        2 :  1=1(50%)  10=1(50%)
+      SW       2 :  3=1(50%)  6=1(50%)
+      W        2 :  1=1(50%)  11=1(50%)
+      NW       1 :  12=1(100%)
+
+    neighbours (mutual: both tiles name each other)   6 one-sided claims dropped
+      tile 0                     N=3(n=7, accepts 1)  NE=1(n=1, accepts 1)  E=6(n=6, accepts 1)  SE=4(n=1, accepts 1)  S=7(n=6, accepts 1)  SW=9(n=1, accepts 1)  W=5(n=1, accepts 1)  NW=2(n=4, accepts 1)
+      tile 1    1                N=12(n=1, accepts 2)  E=12(n=1, accepts 2)  SE=10(n=1, accepts 2)  S=6(n=1, accepts 2)  SW=0(n=1, accepts 3)  W=3(n=1, accepts 2)  NW=11(n=1, accepts 2)
+      tile 2    2                NE=11(n=4, accepts 1)  E=3(n=4, accepts 2)  SE=0(n=4, accepts 3)  SW=3(n=4, accepts 2)  W=11(n=4, accepts 3)
+      tile 3    3                N=11(n=7, accepts 2)  NE=2(n=4, accepts 1)  E=1(n=1, accepts 1)  SE=6(n=3, accepts 2)  S=0(n=7, accepts 2)  SW=5(n=1, accepts 1)  W=2(n=4, accepts 1)
+      tile 4    4                N=6(n=1, accepts 2)  NE=10(n=1, accepts 1)  S=10(n=1, accepts 3)  SW=7(n=1, accepts 3)  NW=0(n=1, accepts 4)
+      tile 5    5                NE=3(n=1, accepts 2)  E=0(n=1, accepts 2)  SE=7(n=1, accepts 2)  S=9(n=1, accepts 1)
+      tile 6    6                N=1(n=1, accepts 1)  S=4(n=1, accepts 1)  W=0(n=6, accepts 2)  NW=3(n=3, accepts 2)
+      tile 7    7                N=0(n=6, accepts 2)  NE=4(n=1, accepts 1)  E=10(n=5, accepts 2)  SW=10(n=4, accepts 1)  W=9(n=1, accepts 1)  NW=5(n=1, accepts 1)
+      tile 9    9                N=5(n=1, accepts 1)  NE=0(n=1, accepts 3)  E=7(n=1, accepts 2)
+      tile 10   10               N=4(n=1, accepts 1)  NE=7(n=4, accepts 1)  SW=4(n=1, accepts 1)  W=7(n=5, accepts 1)  NW=1(n=1, accepts 1)
+      tile 11   11               E=2(n=4, accepts 1)  SE=1(n=1, accepts 1)  S=3(n=7, accepts 1)  SW=2(n=4, accepts 1)
+      tile 12   12               S=1(n=1, accepts 1)  W=1(n=1, accepts 1)
+
+    layout from the walk
+
+    sheet layout  4 x 5, 12 of 12 tiles placed
+      .              11             .              .              
+      2              3              1              12             
+      5              ?              6              .              
+      9              7              4              .              
+      .              .              10             .              
+    12 placed of 12, 6 conflicts   (partial)
+
+    1 set after cutting where the art does not meet:  4x5/12 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 4 cols, 5 of 13 frames read, 12 placed by the walk, decoded here]
+      tile 0     1 1 1 1   0x0100010001000100
+      tile 1     1 1 1 1   0x0100010001000100
+      tile 2     0 1 0 1   0x0000000001000100
+      tile 3     1 1 1 1   0x0100010001000100
+      tile 4     1 1 1 1   0x0100010001000100
+      tile 5     0 1 0 1   0x0000000001000100
+      tile 6     1 1 1 1   0x0100010001000100
+      tile 7     1 1 1 1   0x0100010001000100
+      tile 9     0 1 0 1   0x0000000001000100
+      tile 10    1 1 0 0   0x0100000000000100
+      tile 11    0 0 1 1   0x0000010001000000
+      tile 12    1 0 1 0   0x0100010000000000
+
+
+--- sheet 43: Arena_Flooring.dmi --- 7317 observations, 144 pairs
+    ids: 0="1"  1="2"  2="3"  3="4"  4="5"  5="6"  6="7"  7="8"  8="9"  
+
+  tile 0    "1"   88 obs   self 0.0%
+      N        8 :  3=8(100%)
+      NE       8 :  4=8(100%)
+      E        8 :  1=8(100%)
+
+  tile 1    "2"   551 obs   self 15.6%
+      N       51 :  4=51(100%)
+      NE      51 :  4=43(84%)  5=8(16%)
+      E       51 :  1=43(84%)  2=8(16%)
+      W       51 :  0=8(16%)  1=43(84%)
+      NW      51 :  3=8(16%)  4=43(84%)
+
+  tile 2    "3"   87 obs   self 0.0%
+      N        8 :  5=8(100%)
+      W        8 :  1=8(100%)
+      NW       8 :  4=8(100%)
+
+  tile 3    "4"   465 obs   self 14.2%
+      N       40 :  3=33(82%)  6=7(18%)
+      NE      40 :  4=33(82%)  7=7(18%)
+      E       41 :  4=41(100%)
+      SE      41 :  1=8(20%)  4=33(80%)
+      S       41 :  0=8(20%)  3=33(80%)
+
+  tile 4    "5"   5123 obs   self 71.3%
+      N      497 :  4=463(93%)  7=34(7%)
+      NE     488 :  4=422(86%)  5=33(7%)  7=26(5%)  8=7(1%)
+      E      557 :  4=516(93%)  5=41(7%)
+      SE     510 :  1=43(8%)  2=8(2%)  4=426(84%)  5=33(6%)
+      S      514 :  1=51(10%)  4=463(90%)
+      SW     506 :  0=8(2%)  1=43(8%)  3=33(7%)  4=422(83%)
+      W      557 :  3=41(7%)  4=516(93%)
+      NW     492 :  3=33(7%)  4=426(87%)  6=7(1%)  7=26(5%)
+
+  tile 5    "6"   465 obs   self 14.2%
+      N       40 :  5=33(82%)  8=7(18%)
+      S       41 :  2=8(20%)  5=33(80%)
+      SW      41 :  1=8(20%)  4=33(80%)
+      W       41 :  4=41(100%)
+      NW      40 :  4=33(82%)  7=7(18%)
+
+  tile 6    "7"   77 obs   self 0.0%
+      E        7 :  7=7(100%)
+      SE       7 :  4=7(100%)
+      S        7 :  3=7(100%)
+
+  tile 7    "8"   384 obs   self 13.5%
+      E       33 :  7=26(79%)  8=7(21%)
+      SE      33 :  4=26(79%)  5=7(21%)
+      S       34 :  4=34(100%)
+      SW      33 :  3=7(21%)  4=26(79%)
+      W       33 :  6=7(21%)  7=26(79%)
+
+  tile 8    "9"   77 obs   self 0.0%
+      S        7 :  5=7(100%)
+      SW       7 :  4=7(100%)
+      W        7 :  7=7(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    1                N=3(n=8, accepts 1)  NE=4(n=8, accepts 3)  E=1(n=8, accepts 1)
+      tile 1    2                N=4(n=51, accepts 1)  NE=5(n=8, accepts 2)  E=2(n=8, accepts 1)  W=0(n=8, accepts 1)  NW=3(n=8, accepts 2)
+      tile 2    3                N=5(n=8, accepts 1)  W=1(n=8, accepts 1)  NW=4(n=8, accepts 3)
+      tile 3    4                N=6(n=7, accepts 1)  NE=7(n=7, accepts 2)  E=4(n=41, accepts 1)  SE=1(n=8, accepts 2)  S=0(n=8, accepts 1)
+      tile 4    5                N=7(n=34, accepts 1)  NE=8(n=7, accepts 1)  E=5(n=41, accepts 1)  SE=2(n=8, accepts 1)  S=1(n=51, accepts 1)  SW=0(n=8, accepts 1)  W=3(n=41, accepts 1)  NW=6(n=7, accepts 1)
+      tile 5    6                N=8(n=7, accepts 1)  S=2(n=8, accepts 1)  SW=1(n=8, accepts 2)  W=4(n=41, accepts 1)  NW=7(n=7, accepts 2)
+      tile 6    7                E=7(n=7, accepts 1)  SE=4(n=7, accepts 3)  S=3(n=7, accepts 1)
+      tile 7    8                E=8(n=7, accepts 1)  SE=5(n=7, accepts 2)  S=4(n=34, accepts 1)  SW=3(n=7, accepts 2)  W=6(n=7, accepts 1)
+      tile 8    9                S=5(n=7, accepts 1)  SW=4(n=7, accepts 3)  W=7(n=7, accepts 1)
+
+    layout from the walk
+
+    sheet layout  3 x 3, 9 of 9 tiles placed
+      7              8              9              
+      4              5              6              
+      1              2              3              
+    9 placed of 9, 0 conflicts
+
+    1 set after cutting where the art does not meet:  3x3/9 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 3 cols, 6 of 9 frames read, 9 placed by the walk, decoded here]
+      tile 0     0 1 0 0   0x0000000000000100
+      tile 1     1 1 0 0   0x0100000000000100
+      tile 2     1 0 0 0   0x0100000000000000
+      tile 3     0 1 0 1   0x0000000001000100
+      tile 4     1 1 1 1   0x0100010001000100
+      tile 5     1 0 1 0   0x0100010000000000
+      tile 6     0 0 0 1   0x0000000001000000
+      tile 7     0 0 1 1   0x0000010001000000
+      tile 8     0 0 1 0   0x0000010000000000
+
+
+--- sheet 46: Dark_Grass.dmi --- 1962756 observations, 16 pairs
+    ids: 0=""  
+
+  tile 0    ""   1962756 obs   self 99.9%
+      N   245515 :  0=245515(100%)
+      NE  244919 :  0=244919(100%)
+      E   245490 :  0=245490(100%)
+      SE  244922 :  0=244922(100%)
+      S   245515 :  0=245515(100%)
+      SW  244919 :  0=244919(100%)
+      W   245490 :  0=245490(100%)
+      NW  244922 :  0=244922(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                   
+
+
+--- sheet 48: WallShadow.dmi --- 25887 observations, 16 pairs
+    ids: 0=""  
+
+  tile 0    ""   25887 obs   self 61.3%
+      N     1815 :  0=1815(100%)
+      NE    1573 :  0=1573(100%)
+      E     2952 :  0=2952(100%)
+      SE    1592 :  0=1592(100%)
+      S     1815 :  0=1815(100%)
+      SW    1573 :  0=1573(100%)
+      W     2952 :  0=2952(100%)
+      NW    1592 :  0=1592(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                   
+
+
+--- sheet 50: Flooring.dmi --- 62030 observations, 44 pairs
+    ids: 0=""  1="stairs"  
+
+  tile 0    ""   50036 obs   self 75.1%
+      N     5310 :  0=4694(88%)  1=616(12%)
+      NE    4833 :  0=4283(89%)  1=550(11%)
+      E     5516 :  0=5516(100%)
+      SE    4458 :  0=4291(96%)  1=167(4%)
+      S     4897 :  0=4694(96%)  1=203(4%)
+      SW    4457 :  0=4283(96%)  1=174(4%)
+      W     5516 :  0=5516(100%)
+      NW    4841 :  0=4291(89%)  1=550(11%)
+
+  tile 1    "stairs"   11994 obs   self 45.3%
+      N      815 :  0=203(25%)  1=612(75%)
+      NE     702 :  0=174(25%)  1=528(75%)
+      E     1047 :  1=1047(100%)
+      SE    1078 :  0=550(51%)  1=528(49%)
+      S     1228 :  0=616(50%)  1=612(50%)
+      SW    1078 :  0=550(51%)  1=528(49%)
+      W     1047 :  1=1047(100%)
+      NW     695 :  0=167(24%)  1=528(76%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                     N=1(n=616, accepts 1)  NE=1(n=550, accepts 1)  SE=1(n=167, accepts 1)  S=1(n=203, accepts 1)  SW=1(n=174, accepts 1)  NW=1(n=550, accepts 1)
+      tile 1    stairs           N=0(n=203, accepts 1)  NE=0(n=174, accepts 1)  SE=0(n=550, accepts 1)  S=0(n=616, accepts 1)  SW=0(n=550, accepts 1)  NW=0(n=167, accepts 1)
+
+    layout from the walk
+
+    sheet layout  1 x 2, 2 of 2 tiles placed
+      ?              
+      stairs         
+    2 placed of 2, 2 conflicts   (partial)
+
+    1 set after cutting where the art does not meet:  1x2/2 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 2 cols, 2 of 2 frames read, 2 placed by the walk, decoded here]
+      tile 0     0 0 1 0   0x0000010000000000
+      tile 1     1 0 0 0   0x0100000000000000
+
+
+--- sheet 57: Hole.dmi --- 358 observations, 162 pairs
+    ids: 0=""  1="1"  2="2"  3="3"  5="5"  6="6"  7="7"  8="8"  9="9"  10="10"  12="12"  
+
+  tile 0    ""   10 obs   self 0.0%
+      E        1 :  2=1(100%)
+      W        1 :  2=1(100%)
+
+  tile 1    "1"   52 obs   self 11.5%
+      N        5 :  6=1(20%)  12=4(80%)
+      NE       1 :  10=1(100%)
+      E        5 :  2=2(40%)  12=3(60%)
+      SE       3 :  1=3(100%)
+      NW       4 :  1=3(75%)  2=1(25%)
+
+  tile 2    "2"   34 obs   self 0.0%
+      NE       1 :  5=1(100%)
+      E        3 :  0=1(33%)  3=1(33%)  12=1(33%)
+      SE       1 :  1=1(100%)
+      W        3 :  0=1(33%)  1=2(67%)
+      NW       2 :  12=2(100%)
+
+  tile 3    "3"   10 obs   self 0.0%
+      N        1 :  5=1(100%)
+      W        1 :  2=1(100%)
+
+  tile 5    "5"   36 obs   self 16.7%
+      N        4 :  5=3(75%)  8=1(25%)
+      S        4 :  3=1(25%)  5=3(75%)
+      SW       1 :  2=1(100%)
+      NW       1 :  9=1(100%)
+
+  tile 6    "6"   42 obs   self 14.3%
+      NE       3 :  6=3(100%)
+      E        4 :  8=1(25%)  10=3(75%)
+      SE       2 :  9=1(50%)  12=1(50%)
+      S        4 :  1=1(25%)  10=3(75%)
+      SW       3 :  6=3(100%)
+
+  tile 7    "7"   20 obs   self 10.0%
+      E        2 :  7=1(50%)  8=1(50%)
+      SE       1 :  9=1(100%)
+      W        2 :  7=1(50%)  9=1(50%)
+      NW       1 :  8=1(100%)
+
+  tile 8    "8"   42 obs   self 9.5%
+      SE       3 :  7=1(33%)  8=2(67%)
+      S        4 :  5=1(25%)  9=3(75%)
+      SW       1 :  10=1(100%)
+      W        4 :  6=1(25%)  7=1(25%)  9=2(50%)
+      NW       2 :  8=2(100%)
+
+  tile 9    "9"   34 obs   self 5.9%
+      N        3 :  8=3(100%)
+      E        3 :  7=1(33%)  8=2(67%)
+      SE       2 :  5=1(50%)  9=1(50%)
+      W        1 :  10=1(100%)
+      NW       3 :  6=1(33%)  7=1(33%)  9=1(33%)
+
+  tile 10   "10"   34 obs   self 11.8%
+      N        3 :  6=3(100%)
+      NE       3 :  8=1(33%)  10=2(67%)
+      E        1 :  9=1(100%)
+      S        1 :  12=1(100%)
+      SW       3 :  1=1(33%)  10=2(67%)
+      W        3 :  6=3(100%)
+
+  tile 12   "12"   44 obs   self 9.1%
+      N        1 :  10=1(100%)
+      SE       4 :  2=2(50%)  12=2(50%)
+      S        4 :  1=4(100%)
+      W        4 :  1=3(75%)  2=1(25%)
+      NW       3 :  6=1(33%)  12=2(67%)
+
+    neighbours (mutual: both tiles name each other)   3 one-sided claims dropped
+      tile 0                     E=2(n=1, accepts 2)
+      tile 1    1                N=12(n=4, accepts 1)  NE=10(n=1, accepts 1)  E=12(n=3, accepts 2)  NW=2(n=1, accepts 1)
+      tile 2    2                NE=5(n=1, accepts 1)  SE=1(n=1, accepts 1)  W=0(n=1, accepts 1)  NW=12(n=2, accepts 1)
+      tile 3    3                N=5(n=1, accepts 1)
+      tile 5    5                S=3(n=1, accepts 1)  SW=2(n=1, accepts 1)  NW=9(n=1, accepts 1)
+      tile 6    6                E=10(n=3, accepts 1)  SE=12(n=1, accepts 1)  S=10(n=3, accepts 1)
+      tile 7    7                E=8(n=1, accepts 3)  SE=9(n=1, accepts 2)  W=9(n=1, accepts 2)  NW=8(n=1, accepts 1)
+      tile 8    8                SE=7(n=1, accepts 1)  S=9(n=3, accepts 1)  SW=10(n=1, accepts 1)  W=7(n=1, accepts 1)
+      tile 9    9                N=8(n=3, accepts 2)  E=7(n=1, accepts 1)  SE=5(n=1, accepts 1)  W=10(n=1, accepts 1)  NW=7(n=1, accepts 1)
+      tile 10   10               N=6(n=3, accepts 2)  NE=8(n=1, accepts 1)  E=9(n=1, accepts 1)  S=12(n=1, accepts 1)  SW=1(n=1, accepts 1)  W=6(n=3, accepts 2)
+      tile 12   12               N=10(n=1, accepts 1)  SE=2(n=2, accepts 1)  S=1(n=4, accepts 2)  W=1(n=3, accepts 2)  NW=6(n=1, accepts 2)
+
+    layout from the walk
+
+    sheet layout  4 x 4, 11 of 11 tiles placed
+      .              7              8              .              
+      6              10             9              .              
+      1              12             .              5              
+      .              ?              2              3              
+    11 placed of 11, 6 conflicts   (partial)
+
+    3 sets after cutting where the art does not meet:  2x2/3 tiles  2x2/4 tiles  3x2/4 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 4 cols, 0 of 13 frames read, 11 placed by the walk, decoded here]
+      tile 0     1 1 0 0   0x0100000000000100
+      tile 1     0 1 0 1   0x0000000001000100
+      tile 2     1 1 0 0   0x0100000000000100
+      tile 3     1 0 0 0   0x0100000000000000
+      tile 5     1 0 1 0   0x0100010000000000
+      tile 6     0 1 0 1   0x0000000001000100
+      tile 7     0 0 1 1   0x0000010001000000
+      tile 8     0 0 1 1   0x0000010001000000
+      tile 9     1 1 1 1   0x0100010001000100
+      tile 10    1 1 1 1   0x0100010001000100
+      tile 12    1 1 1 1   0x0100010001000100
+
+
+--- sheet 60: Entrance.dmi --- 8 observations, 8 pairs
+    ids: 0=""  
+
+  tile 0    ""   8 obs   self 0.0%
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                   
